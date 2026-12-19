@@ -72,11 +72,51 @@ input:focus,select:focus,textarea:focus{border-color:#c9a66b;box-shadow:0 0 0 3p
 .package-option small{font-size:11px;line-height:1.55;color:#b8b0a2}
 .package-option.featured{border-color:#b99760;background:linear-gradient(145deg,#292319,#121413)}
 @media(max-width:560px){.package-grid{grid-template-columns:1fr}.package-option{min-height:0}}
+
+/* NOVA EXPERIÊNCIA DINOCOIFAS — identidade premium */
+:root{--bg:#080e18;--ink:#f7f4ed;--muted:#aeb8c5;--gold:#c9a66b;--gold2:#f0d9ad;--navy:#101d31}
+html{scroll-padding-top:24px}
+body{background:radial-gradient(ellipse at 84% 4%,#263c58 0,transparent 34%),radial-gradient(ellipse at 10% 35%,#1a2b40 0,transparent 38%),linear-gradient(145deg,#080e18,#0b111b 55%,#080c13);color:var(--ink)}
+.wrap{width:min(1080px,100%);padding:26px 24px 70px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:7px 0 22px;border-bottom:1px solid #d3b47b35}
+.brand-lockup{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;min-width:0}
+.brand-mark{width:58px;height:58px;display:grid;place-items:center;border-radius:17px;border:1px solid #d2b27a88;background:linear-gradient(145deg,#1d2b3e,#0d1420);box-shadow:0 10px 30px #0007,inset 0 1px #fff2;flex:0 0 auto}
+.brand-mark svg{width:49px;height:49px}
+.brand{display:block;font-size:16px;line-height:1.35;letter-spacing:3.3px;font-weight:900;color:#f6f1e7}
+.brand small{display:block;margin-top:4px;color:#d4b77f;font-size:9px;line-height:1.4;letter-spacing:1.7px;font-weight:750}
+.top-cta{display:inline-flex;align-items:center;gap:13px;padding:12px 16px;border:1px solid #d2b27a70;border-radius:999px;color:#f2dfbd;text-decoration:none;font-size:10px;font-weight:850;letter-spacing:1px;transition:.2s;background:#d2b27a0b}
+.top-cta span{font-size:16px}.top-cta:hover{background:#d2b27a20;transform:translateY(-1px)}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:78px 0 56px;min-height:370px}
+.hero:after{content:"";position:absolute;z-index:-1;right:2%;top:16%;width:min(34vw,330px);aspect-ratio:1;border-radius:50%;border:1px solid #d2b27a26;box-shadow:0 0 0 22px #d2b27a08,0 0 0 48px #d2b27a05,0 0 80px #b68c4d12; background:radial-gradient(circle,#d4b77f10,transparent 68%)}
+.eyebrow{font-size:10px;letter-spacing:2.5px;color:#e8cf9f}.eyebrow:before{width:30px}
+h1{max-width:740px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(42px,6.6vw,72px);line-height:1.02;letter-spacing:-2px;font-weight:500;margin:19px 0 19px;text-wrap:balance}
+h1 span{color:#e3c48b;text-shadow:0 8px 35px #c9a66b20}
+.hero p{max-width:560px;font-size:15px;line-height:1.85;color:#b7c1ce}
+.trust{gap:9px;margin-top:26px}.trust span{padding:9px 13px;border:1px solid #d2b27a30;border-radius:7px;background:#111d2b9c;color:#d9d4ca;font-size:10px;letter-spacing:.04em}
+form{gap:16px;max-width:920px;margin:0 auto}
+.card{position:relative;background:linear-gradient(145deg,#142033f2,#0e1725f5);border:1px solid #d2b27a35;border-radius:17px;padding:25px 27px;box-shadow:0 18px 55px #0004,inset 0 1px #ffffff08;backdrop-filter:blur(12px)}
+.heading{gap:13px;margin-bottom:9px}.num{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#d6b77b25,#d6b77b08);border:1px solid #d6b77b70;color:#f1d7a7;font-size:11px}
+.card h2{font-family:Georgia,'Times New Roman',serif;font-size:21px;color:#f5eee1;font-weight:500}.hint{font-size:11px;color:#aeb9c7;letter-spacing:.035em;margin-bottom:19px}
+label{font-size:11px;color:#e5dfd3;letter-spacing:.02em}
+input,select,textarea{background:#091321;border:1px solid #3a4b60;border-radius:9px;color:#f7f4ed;min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:#d5b77e;box-shadow:0 0 0 3px #d5b77e20}
+input::placeholder,textarea::placeholder{color:#77879a}
+.choice,.package-option{background:#0c1726;border:1px solid #34465a;border-radius:11px;color:#e9e4da;transition:border-color .2s,background .2s,transform .2s}
+.choice:hover,.package-option:hover{border-color:#b99860;transform:translateY(-1px)}
+.choice:has(input:checked),.package-option:has(input:checked){border-color:#dfc18a;background:#d2b27a13;box-shadow:0 0 0 1px #d2b27a25}
+.choice input,.package-option input{accent-color:#d2b27a}
+.package-option{padding:18px;min-height:150px}.package-option .package-name{color:#e2c48e;font-size:10px;letter-spacing:2.2px}.package-option strong{color:#f3dfb8;font-size:21px}.package-option small{color:#b5bfca;font-size:11px;line-height:1.65}.package-option.featured{background:linear-gradient(145deg,#263247,#101b2a);border-color:#c9a66b}
+.note{color:#aab6c4;line-height:1.75}.pricebox{background:#091321;border:1px solid #b8945c70;border-radius:12px}.price-row{color:#e4e6e7}.total strong{font-family:Georgia,serif;color:#f0d7a6;font-size:34px}
+.disclaimer{border-left-color:#d2b27a;background:#d2b27a10;color:#c9c5bc;line-height:1.75}
+.submit{background:linear-gradient(110deg,#a98247,#e6cb91 52%,#bd965b);border:1px solid #f2dfb9;color:#111927;border-radius:10px;padding:18px;font-size:12px;font-weight:900;letter-spacing:1.2px;box-shadow:0 14px 34px #0006;transition:transform .2s,filter .2s}
+.submit:hover{filter:brightness(1.08);transform:translateY(-2px)}.privacy,.footer{color:#8291a2}.footer{padding-top:32px;line-height:2;letter-spacing:.04em}
+@media(max-width:650px){.wrap{padding:15px 13px 42px}.top{align-items:center}.brand-mark{width:48px;height:48px;border-radius:14px}.brand-mark svg{width:42px;height:42px}.brand{font-size:13px;letter-spacing:2.2px}.brand small{font-size:7px;letter-spacing:1px}.top-cta{padding:10px 11px;font-size:8px;gap:6px;white-space:nowrap}.hero{padding:51px 3px 36px;min-height:0}.hero:after{width:190px;right:-80px;top:3%}h1{font-size:clamp(39px,10vw,53px);letter-spacing:-1.5px}.hero p{font-size:13px}.trust{gap:7px}.trust span{font-size:9px;padding:8px 9px}.card{padding:19px 15px;border-radius:14px}.card h2{font-size:19px}.package-option{min-height:0;padding:15px}.total strong{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body><main class="wrap">
-<header class="top"><div class="mark">🦕</div><div class="brand">DINOCOIFAS<small>ORÇAMENTO TÉCNICO</small></div></header>
-<section class="hero"><div class="eyebrow">Atendimento residencial e comercial</div><h1>Seu orçamento,<br><span>com clareza e confiança.</span></h1><p>Conte o que precisa, informe as condições do equipamento e envie fotos. Você recebe uma estimativa inicial antes de conversar com nossa equipe técnica.</p><div class="trust"><span>✦ Atendimento especializado</span><span>✦ Estimativa transparente</span><span>✦ Retorno pelo WhatsApp</span></div></section>
+<header class="top"><a class="brand-lockup" href="#inicio" aria-label="DinoCoifas, início"><span class="brand-mark"><svg viewBox="0 0 96 96" role="img" aria-label="Símbolo de coifa e chama"><defs><linearGradient id="goldMark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4dfb6"/><stop offset=".52" stop-color="#c9a66b"/><stop offset="1" stop-color="#8d6938"/></linearGradient></defs><path d="M18 43h60l-7 14H25z" fill="none" stroke="url(#goldMark)" stroke-width="4" stroke-linejoin="round"/><path d="M29 58v9m38-9v9M24 70h48" fill="none" stroke="url(#goldMark)" stroke-width="3.5" stroke-linecap="round"/><path d="M49 10c3 11-8 15-5 25 2 6 9 8 13 3 4-5 1-10 0-13 12 9 17 19 12 29-4 8-12 12-22 10-12-2-19-12-16-23 2-8 9-13 18-19z" fill="url(#goldMark)" opacity=".95"/><path d="M49 39c1 6-5 8-3 13 1 3 5 4 7 1 2-3 0-6-1-8 6 5 7 10 4 14-3 4-9 4-12 0-4-5-1-13 5-20z" fill="#151a20"/></svg></span><span class="brand">DINOCOIFAS<small>COIFAS E SISTEMAS DE EXAUSTÃO</small></span></a><a class="top-cta" href="#quoteForm">SOLICITAR ORÇAMENTO <span>↗</span></a></header>
+<section class="hero" id="inicio"><div class="eyebrow">ENGENHARIA DE EXAUSTÃO · ATENDIMENTO ESPECIALIZADO</div><h1>Seu ambiente merece<br><span>uma exaustão impecável.</span></h1><p>Da coifa ao exaustor, cuidamos do sistema completo. Conte o que precisa e receba uma estimativa técnica, transparente e sem compromisso.</p><div class="trust"><span>01 · Atendimento técnico</span><span>02 · Estimativa transparente</span><span>03 · Retorno direto no WhatsApp</span></div></section>
 <form id="quoteForm">
 <section class="card"><div class="heading"><span class="num">01</span><h2>Seus dados</h2></div><p class="hint">Como podemos falar com você?</p><div class="grid">
 <div class="field"><label for="name">Nome completo *</label><input id="name" required placeholder="Seu nome"></div><div class="field"><label for="phone">Seu WhatsApp *</label><input id="phone" required inputmode="tel" placeholder="(11) 99999-9999"></div>
